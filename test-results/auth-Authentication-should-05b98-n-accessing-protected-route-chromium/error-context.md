@@ -1,0 +1,59 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - link "Portfolio" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e7]
+          - generic [ref=e10]: Portfolio
+        - navigation [ref=e11]:
+          - link "Overview" [ref=e12] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e13]
+            - generic [ref=e18]: Overview
+          - link "My Orders" [ref=e19] [cursor=pointer]:
+            - /url: /dashboard/orders
+            - img [ref=e20]
+            - generic [ref=e23]: My Orders
+          - link "Messages" [ref=e24] [cursor=pointer]:
+            - /url: /dashboard/messages
+            - img [ref=e25]
+            - generic [ref=e27]: Messages
+          - link "Payments" [ref=e28] [cursor=pointer]:
+            - /url: /dashboard/payments
+            - img [ref=e29]
+            - generic [ref=e31]: Payments
+          - link "Profile" [ref=e32] [cursor=pointer]:
+            - /url: /dashboard/profile
+            - img [ref=e33]
+            - generic [ref=e36]: Profile
+    - generic [ref=e37]:
+      - banner [ref=e38]
+      - main [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - heading "Dashboard" [level=1] [ref=e43]
+            - paragraph [ref=e44]: Manage your portfolio content and settings
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - heading "Projects" [level=3] [ref=e48]
+                - paragraph [ref=e49]: Manage your projects
+              - button "View Projects" [ref=e51] [cursor=pointer]
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - heading "Blog Posts" [level=3] [ref=e54]
+                - paragraph [ref=e55]: Manage your blog content
+              - button "View Posts" [ref=e57] [cursor=pointer]
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - heading "Settings" [level=3] [ref=e60]
+                - paragraph [ref=e61]: Configure your portfolio
+              - button "Open Settings" [ref=e63] [cursor=pointer]
+  - button [ref=e64] [cursor=pointer]:
+    - img [ref=e65]
+  - alert [ref=e67]
+```

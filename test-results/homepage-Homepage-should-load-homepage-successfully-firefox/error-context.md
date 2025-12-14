@@ -1,0 +1,62 @@
+# Page snapshot
+
+```yaml
+- generic [active]:
+  - alert [ref=e1]
+  - dialog [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - heading "Build Error" [level=1] [ref=e7]
+        - paragraph [ref=e8]: Failed to compile
+        - generic [ref=e9]:
+          - text: Next.js (14.2.33) is outdated
+          - link "(learn more)" [ref=e11] [cursor=pointer]:
+            - /url: https://nextjs.org/docs/messages/version-staleness
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "./src/app/(root)/contact/page.tsx" [ref=e14] [cursor=pointer]:
+            - text: ./src/app/(root)/contact/page.tsx
+            - img [ref=e15]
+          - generic [ref=e19]:
+            - generic [ref=e20]: "Error:"
+            - text: x
+            - generic [ref=e21]: Expression expected ,-[
+            - text: C:\Users\shahi\OneDrive\Desktop\vs\pfolio\src\app\(root)\contact\page.tsx
+            - generic [ref=e22]: :74:1]
+            - text: "74"
+            - generic [ref=e23]: "| }"
+            - text: "75"
+            - generic [ref=e24]: "|"
+            - text: "76"
+            - generic [ref=e25]: "| return ("
+            - text: "77"
+            - generic [ref=e26]: "| <> :"
+            - generic [ref=e27]: ^
+            - text: "78"
+            - generic [ref=e28]: "| <StructuredData type=\"Breadcrumb\" data={breadcrumbSchema} />"
+            - text: "79"
+            - generic [ref=e29]: "| <div className=\"container mx-auto px-6 py-24 space-y-12\">"
+            - text: "80"
+            - generic [ref=e30]: "| <FadeIn> `----"
+            - text: x
+            - generic [ref=e31]: Expected ',', got 'className' ,-[
+            - text: C:\Users\shahi\OneDrive\Desktop\vs\pfolio\src\app\(root)\contact\page.tsx
+            - generic [ref=e32]: :76:1]
+            - text: "76"
+            - generic [ref=e33]: "| return ("
+            - text: "77"
+            - generic [ref=e34]: "| <>"
+            - text: "78"
+            - generic [ref=e35]: "| <StructuredData type=\"Breadcrumb\" data={breadcrumbSchema} />"
+            - text: "79"
+            - generic [ref=e36]: "| <div className=\"container mx-auto px-6 py-24 space-y-12\"> :"
+            - generic [ref=e37]: ^^^^^^^^^
+            - text: "80"
+            - generic [ref=e38]: "| <FadeIn>"
+            - text: "81"
+            - generic [ref=e39]: "| <div className=\"text-center space-y-4 max-w-2xl mx-auto\">"
+            - text: "82"
+            - generic [ref=e40]: "| <h1 className=\"text-5xl font-bold\">Get In Touch</h1> `---- Caused by: Syntax Error"
+        - contentinfo [ref=e41]:
+          - paragraph [ref=e42]: This error occurred during the build process and can only be dismissed by fixing the error.
+```
